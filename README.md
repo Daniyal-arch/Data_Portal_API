@@ -132,6 +132,9 @@ providers:
 
 ## Architecture
 
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the full design: diagrams, parsing pipeline, EODAG
+integration, interfaces, trade-offs and known limitations.
+
 ```
 geodatahub/
 ├── models/          # Core data models (DataRequest, SearchResult)
